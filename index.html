@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un encuentro para recordar</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="sala">
+<canvas id="lienzo" width="1920" height="1080" aria-label="Audiovisual Un encuentro para recordar"></canvas>
+<nav>
+<button id="play">Reproducir</button>
+<input id="barra" type="range" min="0" max="196" step="0.1" value="0" aria-label="Línea de tiempo">
+<output id="reloj">0:00</output>
+<label>Volumen <input id="vol" type="range" min="0" max="1" step="0.05" value="0.8"></label>
+<button id="grabar">Grabar video</button><button id="full">Pantalla completa</button>
+</nav>
+<p id="aviso" role="status"></p>
+</main><script src="script.js"></script></body></html>

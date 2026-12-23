@@ -1,0 +1,14 @@
+CÓMO ABRIRLO
+1. Descomprima el ZIP. Necesita Python instalado y Chrome o Edge.
+2. Windows: doble clic en iniciar.bat. Mac/Linux: en la carpeta, python3 -m http.server 8000 y abra http://localhost:8000
+
+VOZ Y MÚSICA (assets/audio)
+- voz1.mp3 ... voz6.mp3: su narración (textos en VOZ, dentro de script.js). Sin ellos habla la voz del navegador, que NO queda en la grabación.
+- musica.mp3: música instrumental. Sin ella suena un acorde suave generado.
+FOTO DE DÍA: assets/images/capilla_dia.jpg (se muestra sola en el capítulo 3).
+
+EXPORTAR: botón "Grabar video" (tiempo real, WebM). Para MP4:
+ffmpeg -i un_encuentro_para_recordar.webm -c:v libx264 -crf 18 -preset slow -c:a aac -b:a 192k salida.mp4
+(Es una recodificación con pérdida mínima, no sin pérdida.)
+
+VIDEOS: copias 720p H.264 recortadas. GX010259 usa del 1:52 al 2:38 del original.
